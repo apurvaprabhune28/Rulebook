@@ -1,0 +1,11 @@
+.rulebook-data/
+node_modules/
+public/
+.vercel/
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+.DS_Store
+Thumbs.db

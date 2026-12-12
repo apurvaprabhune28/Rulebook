@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  font: 13px/1.45 system-ui, sans-serif;
+  color: #201e19;
+  background: #f7f5ee;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { width: 420px; margin: 0; }
+header, .summary, .card-heading, .style-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header { padding: 18px 20px; background: #26251f; color: #faf7ee; }
+h1 { margin: 0; font: 36px/1 Georgia, serif; letter-spacing: -.045em; }
+h1 span { color: #deef84; }
+p, h2 { margin: 0; }
+#page { color: #dbd8ca; margin-top: 6px; max-width: 285px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+main { padding: 12px 20px 16px; }
+.summary { min-height: 34px; }
+#scope { display: flex; gap: 6px; margin-bottom: 8px; }
+#scope button[aria-pressed="true"] { background: #deef84; border-color: #889344; font-weight: 600; }
+button, input { font: inherit; }
+button {
+  cursor: pointer;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #a19c8a;
+  border-radius: 6px;
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+button:hover { background: #deef84; color: #201e19; border-color: #889344; }
+button:disabled { opacity: .55; cursor: wait; }
+:focus-visible { outline: 2px solid #687a17; outline-offset: 2px; }
+header :focus-visible { outline-color: #deef84; }
+#filter-label { display: block; margin: 9px 0 12px; }
+#filter-label span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+input { width: 100%; padding: 7px 10px; border: 1px solid #a19c8a; border-radius: 6px; background: #fffefa; }
+#results { display: grid; gap: 9px; }
+.card { background: #fffefa; border: 1px solid #e0dccd; border-radius: 10px; overflow: hidden; }
+.card-heading { padding: 10px 12px; align-items: flex-start; }
+h2 { font-size: 16px; overflow-wrap: anywhere; }
+.count { flex: none; font-size: 11px; background: #eaf2c6; padding: 2px 7px; border-radius: 20px; }
+.style { border-top: 1px solid #eae6da; padding: 9px 12px; }
+.specimen { font-size: 22px; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.metadata, .stack, footer { color: #605c50; font-size: 11px; }
+.metadata, .stack { overflow-wrap: anywhere; }
+.style-top { align-items: flex-start; }
+.style-top > div { min-width: 0; }
+footer { border-top: 1px solid #e0dccd; padding: 9px 20px; }

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Type Audit</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Type Audit<span>.</span></h1>
+      <p id="page">Current tab</p>
+    </div>
+    <button id="rescan" type="button">Rescan</button>
+  </header>
+  <main>
+    <div id="scope" role="group" aria-label="Scan scope" hidden>
+      <button id="selection-mode" type="button" aria-pressed="false">Selection</button>
+      <button id="page-mode" type="button" aria-pressed="true">Whole page</button>
+    </div>
+    <div class="summary">
+      <p id="status" role="status">Scanning page typography…</p>
+      <button id="copy-all" type="button" hidden>Copy CSS</button>
+    </div>
+    <label id="filter-label" hidden>
+      <span>Filter typefaces</span>
+      <input id="filter" type="search" placeholder="Filter typefaces…" autocomplete="off">
+    </label>
+    <section id="results" aria-label="Detected typefaces"></section>
+  </main>
+  <footer>Shows computed CSS stacks. Rendered fonts can vary by glyph.</footer>
+</body>
+</html>

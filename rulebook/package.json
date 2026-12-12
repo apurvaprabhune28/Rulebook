@@ -1,0 +1,13 @@
+{
+  "name": "personal-rulebook",
+  "private": true,
+  "engines": {"node": "24.x"},
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "db:setup": "node scripts/database.mjs",
+    "db:import": "node scripts/database.mjs import",
+    "db:prune": "node scripts/database.mjs prune"
+  },
+  "dependencies": {"pg": "8.16.3"}
+}

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Type Audit",
+  "version": "1.0.0",
+  "description": "Discover the typefaces and CSS typography used on the current page.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Type Audit",
+    "default_popup": "popup.html"
+  }
+}
